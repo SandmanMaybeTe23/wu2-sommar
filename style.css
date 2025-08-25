@@ -1,0 +1,62 @@
+
+
+.topnav {
+  background-color: green;
+  overflow: hidden;
+     animation-timing-function: linear;  
+    animation: mymove 5s infinite;
+}
+
+.topnav a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+  
+}
+.topnav h2 {
+    text-align: center;
+}
+
+body{
+    background-color: black;
+ 
+
+}
+
+.boximg {
+  border: solid blue;
+  padding: 2rem;
+  background-color:rgb(255, 254, 254);
+  margin-inline: auto;
+  max-width: 80ch;
+  margin-top: 12ch;
+  padding-bottom: 5rem;
+}
+
+
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+
+img{
+    max-width: 50%;
+    max-height: 50%;
+    margin: 1ch;
+}
+
+@keyframes mymove{
+    0% {background-color: red;}
+    15% {background-color: orange;}
+    25% {background-color: yellow;}
+    35% {background-color: green;}
+    55% {background-color: rgb(127, 127, 253);}
+    65% {background-color: rgb(187, 91, 255);}
+    75% { background-color: violet;}
+    100% {background-color: red;}
+}
